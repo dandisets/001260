@@ -35,8 +35,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: surgical technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1662670041381
-  numberOfFiles: 115
+  numberOfBytes: 1716531475984
+  numberOfFiles: 116
   numberOfSamples: 1
   numberOfSubjects: 43
   schemaKey: AssetsSummary
